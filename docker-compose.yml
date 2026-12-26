@@ -42,6 +42,7 @@ services:
       ConnectionStrings__DefaultConnection: >-
         Host=db;Database=clinic_scheduler;Username=postgres;Password=${POSTGRES_PASSWORD:-devpassword}
       SeedAdmin__Password: ${SEED_ADMIN_PASSWORD:-Admin@1986}
+      Jwt__SigningKey: ${JWT_SIGNING_KEY:-}
       Gemini__ApiKey: ${GEMINI_API_KEY}
       Gemini__Model: "gemini-2.5-flash"
       Agent__Provider: ${AGENT_PROVIDER:-Gemini}
